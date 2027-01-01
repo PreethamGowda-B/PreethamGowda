@@ -2,7 +2,7 @@
 
 A personal engineering portfolio built with Next.js and TypeScript. It presents my projects, experience, education and technical interests through case studies and interactive, illustrative architecture walkthroughs.
 
-[GitHub profile](https://github.com/PreethamGowda-B) · [LinkedIn](https://www.linkedin.com/in/preetham-gowda-88393a391/) · [Professional email](mailto:preethamgowdab07@gmail.com)
+[Live portfolio](https://preetham-gowda.vercel.app) · [GitHub profile](https://github.com/PreethamGowda-B) · [LinkedIn](https://www.linkedin.com/in/preetham-gowda-88393a391/) · [Professional email](mailto:preethamgowdab07@gmail.com)
 
 ## About me
 
@@ -95,7 +95,7 @@ The manifest provides the lint and build scripts. There is no dedicated automate
 
 ### Deployment
 
-Deploy the Next.js project using its production build (`npm run build`) and start command (`npm run start`) or a compatible Next.js hosting platform. The previously configured portfolio URL in `lib/resume-data.ts` did not resolve successfully in the latest link check; no working portfolio deployment is claimed here. Verify the destination and metadata base before publishing a new deployment.
+Deploy the Next.js project using its production build (`npm run build`) and start command (`npm run start`) or a compatible Next.js hosting platform. The [public portfolio](https://preetham-gowda.vercel.app) returned HTTP 200 and displayed the expected portfolio title during review. The older URL in `lib/resume-data.ts` returned 404; reconcile that metadata base, sitemap and canonical links with the verified live URL in a separately reviewed source change. The exact deployed revision was not verified.
 
 ## Engineering notes and limitations
 
